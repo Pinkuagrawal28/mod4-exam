@@ -1,0 +1,5 @@
+name: 'delete_blogs'
+type: module
+description: 'To Delete the old blogs more than 1 year of the Guest Blogger'
+package: Custom Module
+core_version_requirement: ^10

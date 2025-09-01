@@ -1,0 +1,29 @@
+uuid: 66432e31-255c-4271-91d6-360ee0e92374
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ntags
+    - node.type.blog_type
+    - taxonomy.vocabulary.tags
+id: node.blog_type.field_ntags
+field_name: field_ntags
+entity_type: node
+bundle: blog_type
+label: ntags
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tags: tags
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

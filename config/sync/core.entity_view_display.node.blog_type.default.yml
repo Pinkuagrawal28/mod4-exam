@@ -1,0 +1,54 @@
+uuid: 939dbec6-3564-41cc-9702-d19ccd16f5aa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.blog_type.field_body
+    - field.field.node.blog_type.field_ntags
+    - field.field.node.blog_type.field_published_date
+    - node.type.blog_type
+  module:
+    - datetime
+    - expand_collapse_formatter
+    - user
+id: node.blog_type.default
+targetEntityType: node
+bundle: blog_type
+mode: default
+content:
+  field_body:
+    type: expand_collapse_formatter
+    label: above
+    settings:
+      trim_length: 300
+      default_state: collapsed
+      link_text_open: 'Read more'
+      link_text_close: 'Show less'
+      link_class_open: ecf-open
+      link_class_close: ecf-close
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_ntags:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_published_date:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

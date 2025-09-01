@@ -1,0 +1,5 @@
+name: 'Writer_form'
+type: module
+description: 'To Register New Authors/Writers to the site'
+package: Custom Module
+core_version_requirement: ^10

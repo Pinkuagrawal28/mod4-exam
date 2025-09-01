@@ -1,0 +1,24 @@
+<?php
+
+/**
+ * Implements hook_cron().
+ */
+function delete_blogs_cron()
+{
+  //Storing the Limit date
+  $date = new \DateTime('-1 year');
+
+  //getting nid On the basis of Time and User Role
+  $nids = \Drupal::entityQuery('node')
+    ->condition('type', 'blog_type')
+    ->condition('uid.entity.roles.target_id', 'guest_blogger')
+    ->condition('field_published_date', date('Y-m-d', $date->getTimestamp()), '<=')
+    ->accessCheck(TRUE)
+    ->execute();
+
+  if (!empty($nids)) {
+    $storage_handler = \Drupal::entityTypeManager()->getStorage('node');
+    $nodes = $storage_handler->loadMultiple($nids);
+    $storage_handler->delete($nodes);
+  }
+}

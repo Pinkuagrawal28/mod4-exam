@@ -1,0 +1,17 @@
+uuid: 7cd97ae1-784a-40a0-9cab-df32f00c04f7
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Blog type'
+type: blog_type
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true
