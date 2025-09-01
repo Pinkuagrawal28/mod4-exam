@@ -1,0 +1,7 @@
+writer_form.config:
+  path: "/become-an-author"
+  defaults:
+    _form: '\Drupal\writer_form\Form\WriterForm'
+    _title: "Become an Author"
+  requirements:
+    _permission: "access content"

@@ -1,0 +1,9 @@
+uuid: 387d17a9-883f-4ce1-b748-166ed00a9a34
+langcode: en
+status: true
+dependencies: {  }
+id: guest_blogger
+label: 'Guest blogger'
+weight: 7
+is_admin: null
+permissions: {  }

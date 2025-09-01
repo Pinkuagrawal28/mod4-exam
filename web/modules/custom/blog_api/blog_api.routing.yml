@@ -1,0 +1,35 @@
+blog_api.example:
+  path: '/api/blogs'
+  defaults:
+    _controller: '\Drupal\blog_api\Controller\APIResponseController::fetchByAll'
+    _format: 'json'
+  methods: [GET]
+  requirements:
+    _permission: 'access content'
+
+blog_api.date:
+  path: '/api/blogs/date/{date_form}/{date_to}'
+  defaults:
+    _controller: '\Drupal\blog_api\Controller\APIResponseController::filterByDate'
+    _format: 'json'
+  methods: [GET]
+  requirements:
+    _permission: 'access content'
+
+blog_api.tag:
+  path: '/api/blogs/tag/{tag}'
+  defaults:
+    _controller: '\Drupal\blog_api\Controller\APIResponseController::filterByTags'
+    _format: 'json'
+  methods: [GET]
+  requirements:
+    _permission: 'access content'
+
+blog_api.author:
+  path: '/api/blogs/author/{author_name}'
+  defaults:
+    _controller: '\Drupal\blog_api\Controller\APIResponseController::filterByAuthor'
+    _format: 'json'
+  methods: [GET]
+  requirements:
+    _permission: 'access content'

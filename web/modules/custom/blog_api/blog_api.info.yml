@@ -1,0 +1,5 @@
+name: 'blog_api'
+type: module
+description: 'To Expose the Api for the blogs with filters.'
+package: Custom Module
+core_version_requirement: ^10

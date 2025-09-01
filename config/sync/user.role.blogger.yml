@@ -1,0 +1,9 @@
+uuid: 485bc773-5860-4d66-8e31-eab0037a117b
+langcode: en
+status: true
+dependencies: {  }
+id: blogger
+label: Blogger
+weight: 6
+is_admin: null
+permissions: {  }
